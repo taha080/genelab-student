@@ -35,12 +35,14 @@ Tabs along the top switch tools. The address hash opens a tool directly. With no
 - **Animation.** A schematic double helix (about 10.5 base pairs per turn), transcription, and translation of a short synthetic open reading frame, plus a replication fork and a ribosome with tRNAs and a growing peptide. Play, pause, and step. When the browser requests reduced motion, Play stays off and Step still moves one base or one codon.
 - **Sequences.** Paste DNA or FASTA. The page reverse-complements a record, counts bases, finds classroom restriction sites, lists open reading frames on all six frames, and aligns two sequences with a short global alignment. An ORF here is an ATG followed, in frame, by a stop. Alignment stops at 500 bases on each sequence. The enzymes are EcoRI, BamHI, HindIII, NotI, XhoI, SalI, EcoRV, SmaI, PstI, KpnI, SacI, NdeI, NcoI, XbaI, SpeI, and BglII.
 - **Biochemistry.** Three sections: Basics, Krebs cycle, and Gluconeogenesis. Basics covers the 20 amino acids (filterable by side-chain group), an interactive Michaelis–Menten plot with a Lineweaver–Burk view, and short overviews of proteins, nucleic acids, polysaccharides, and lipids. The Krebs section walks all eight steps of the citric acid cycle and can play, pause, and step. Gluconeogenesis walks the route from pyruvate back to glucose, can show only the four bypass enzymes, and includes the Cori cycle.
-- **Metabolism.** Six lessons, each with a step-through and a quiz of at least four questions. Scores are saved on the progress dashboard.
+- **Metabolism.** Eight lessons, each with a step-through and a quiz of at least four questions. Scores are saved on the progress dashboard.
   - Introduction to metabolism (a pathway map)
   - Phosphoryl group transfer and ATP
   - Glycolysis (ten steps, investment and payoff)
   - Glycogenolysis (liver and muscle)
   - Pentose phosphate pathway
+  - Urea cycle
+  - Beta-oxidation
   - Oxidative phosphorylation
 
   The map also opens the citric acid cycle and gluconeogenesis, which live on the Biochemistry tab. Glycolysis, glycogen breakdown, the citric acid cycle, electron transport, and ATP synthase have play, pause, speed (0.5×, 1×, and 2×), and step. Reduced motion keeps those scenes on Step.
